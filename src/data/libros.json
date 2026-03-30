@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "La sombra del viento",
+    "authors": [{ "name": "Carlos Ruiz Zafón" }],
+    "category": "Novela",
+    "description": "Una historia de misterio y libros en la ciudad de Barcelona.",
+    "price": 12990,
+    "stock": 6,
+    "image": "https://covers.openlibrary.org/b/id/8231996-M.jpg"
+  },
+  {
+    "id": "2",
+    "title": "El principito",
+    "authors": [{ "name": "Antoine de Saint-Exupéry" }],
+    "category": "Fantasía",
+    "description": "Un clásico breve y reflexivo sobre la vida y la amistad.",
+    "price": 8990,
+    "stock": 10,
+    "image": "https://covers.openlibrary.org/b/id/10521270-M.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Cien años de soledad",
+    "authors": [{ "name": "Gabriel García Márquez" }],
+    "category": "Novela",
+    "description": "Una obra representativa del realismo mágico latinoamericano.",
+    "price": 14990,
+    "stock": 4,
+    "image": "https://covers.openlibrary.org/b/id/11153210-M.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Harry Potter y la piedra filosofal",
+    "authors": [{ "name": "J.K. Rowling" }],
+    "category": "Fantasía",
+    "description": "Un niño descubre que es mago y entra a Hogwarts.",
+    "price": 11990,
+    "stock": 8,
+    "image": "https://covers.openlibrary.org/b/id/7984916-M.jpg"
+  },
+  {
+    "id": "5",
+    "title": "El señor de los anillos",
+    "authors": [{ "name": "J.R.R. Tolkien" }],
+    "category": "Fantasía",
+    "description": "Una épica aventura en la Tierra Media.",
+    "price": 19990,
+    "stock": 5,
+    "image": "https://covers.openlibrary.org/b/id/8231856-M.jpg"
+  },
+  {
+    "id": "6",
+    "title": "1984",
+    "authors": [{ "name": "George Orwell" }],
+    "category": "Distopía",
+    "description": "Un mundo controlado por el Gran Hermano.",
+    "price": 10990,
+    "stock": 7,
+    "image": "https://covers.openlibrary.org/b/id/7222246-M.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Orgullo y prejuicio",
+    "authors": [{ "name": "Jane Austen" }],
+    "category": "Romance",
+    "description": "Una historia clásica sobre amor, orgullo y diferencias sociales.",
+    "price": 9990,
+    "stock": 6,
+    "image": "https://covers.openlibrary.org/b/id/8091016-M.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Los juegos del hambre",
+    "authors": [{ "name": "Suzanne Collins" }],
+    "category": "Distopía",
+    "description": "Una joven lucha por sobrevivir en un juego mortal televisado.",
+    "price": 12990,
+    "stock": 9,
+    "image": "https://covers.openlibrary.org/b/id/7260416-M.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Don Quijote de la Mancha",
+    "authors": [{ "name": "Miguel de Cervantes" }],
+    "category": "Clásico",
+    "description": "Las aventuras de un caballero que lucha contra molinos de viento.",
+    "price": 15990,
+    "stock": 3,
+    "image": "https://covers.openlibrary.org/b/id/8235116-M.jpg"
+  },
+  {
+    "id": "10",
+    "title": "El código Da Vinci",
+    "authors": [{ "name": "Dan Brown" }],
+    "category": "Misterio",
+    "description": "Un thriller lleno de secretos ocultos en obras de arte.",
+    "price": 11990,
+    "stock": 7,
+    "image": "https://covers.openlibrary.org/b/id/240726-M.jpg"
+  },
+  {
+    "id": "11",
+    "title": "It",
+    "authors": [{ "name": "Stephen King" }],
+    "category": "Terror",
+    "description": "Un grupo de amigos enfrenta un mal aterrador en su infancia.",
+    "price": 18990,
+    "stock": 4,
+    "image": "https://covers.openlibrary.org/b/id/8231991-M.jpg"
+  },
+  {
+    "id": "12",
+    "title": "La chica del tren",
+    "authors": [{ "name": "Paula Hawkins" }],
+    "category": "Suspenso",
+    "description": "Una mujer se ve envuelta en una misteriosa desaparición.",
+    "price": 10990,
+    "stock": 5,
+    "image": "https://covers.openlibrary.org/b/id/8231852-M.jpg"
+  }
+]
